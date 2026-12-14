@@ -4,10 +4,9 @@ Página: **https://silasfribeiro.github.io**
 
 ![AG One](img/ag2-inicio.jpg)
 
-Aplicações com IA, nascidas de um problema real. Aqui estão o AG One (ecossistema de gestão automotiva), o Orbi, o Verbo Vivo e a simulação do Yume.
+Aplicações com IA, nascidas de um problema real. Aqui estão o AG One (ecossistema de gestão automotiva), o Kyro (gastos do carro por voz, com IA que roda no próprio celular), o Yume (estoque e vendas de um ateliê, sem servidor), o Orbi e o Verbo Vivo.
 
 - [A página do portfólio](https://silasfribeiro.github.io) (`index.html`)
-- [A simulação do Yume](https://silasfribeiro.github.io/yume-demo/index.html) (`yume-demo/`), com dados inventados; nada é salvo
-- [As imagens](img) (`img/`): capturas das páginas públicas e telas reconstruídas
+- [As imagens](img) (`img/`): capturas das páginas públicas, telas reais com dados fictícios e telas reconstruídas
 
-As telas do AG One e do Yume são **reconstruções com dados fictícios**: nenhum dado real da loja ou de clientes é exibido. O código do AG One é privado.
+O Kyro e o Yume aparecem com **telas reais do app e dados fictícios**; as telas do AG One são **reconstruções com dados fictícios**. Nenhum dado real da loja ou de clientes é exibido. O código do AG One e do Kyro é privado.

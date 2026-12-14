@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Silas Ribeiro — Aplicações com IA</title>
-<meta name="description" content="Portfólio de Silas Ribeiro: ecossistema de gestão automotiva (AG One), Orbi, Verbo Vivo e outros projetos construídos com IA.">
+<meta name="description" content="Portfólio de Silas Ribeiro: ecossistema de gestão automotiva (AG One), Kyro (app Android com IA no aparelho), Yume, Orbi, Verbo Vivo e outros projetos construídos com IA.">
 <style>
   :root{
     --bg:#f7f6f2; --card:#ffffff; --ink:#1b1d21; --mute:#5d636d; --line:#e3e1da;
@@ -55,7 +55,7 @@
   @media (max-width:640px){.gal{grid-template-columns:1fr}}
   .phones{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}
   .phones img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;object-position:top;border-radius:12px;border:1px solid var(--line)}
-  .shots img,.gal img{cursor:zoom-in}
+  .shots img,.gal img,.phones img{cursor:zoom-in}
   #zoom{position:fixed;inset:0;background:rgba(0,0,0,.86);display:none;align-items:center;justify-content:center;z-index:50;padding:16px;cursor:zoom-out}
   #zoom.on{display:flex}
   #zoom img{max-width:100%;max-height:100%;border-radius:10px;box-shadow:0 10px 40px rgba(0,0,0,.6);background:#000}
@@ -142,6 +142,25 @@
       </article>
 
       <article class="card">
+        <span class="tag">Android · em uso por clientes</span>
+        <h3>Kyro</h3>
+        <p>App Android para controlar os gastos do carro: abastecimentos, manutenções, contas, hodômetro e consumo, com lembretes, relatórios e exportação para Excel. O diferencial é falar com o app: <em>“abasteci 40 litros a 6,29”</em> vira um registro pronto.</p>
+        <ul>
+          <li><strong>IA no aparelho:</strong> um modelo de linguagem (Gemma ou Qwen) roda no próprio celular, sem internet e sem enviar nada para servidor, para entender comandos de voz livres. Frases simples são resolvidas na hora por regras próprias; a IA entra nos casos mais abertos.</li>
+          <li><strong>Privacidade:</strong> sem banco de dados online. Os dados ficam no celular, com backup automático no Google Drive do próprio usuário.</li>
+          <li><strong>Distribuição:</strong> licença por aparelho com código de ativação assinado, atualização dentro do app e canais de teste e de produção publicados pelo GitHub Actions.</li>
+        </ul>
+        <div class="phones">
+          <img src="img/kyro-inicio.jpg" alt="Tela inicial do Kyro com hodômetro, consumo, lembretes e contas do carro" loading="lazy">
+          <img src="img/kyro-combustivel.jpg" alt="Histórico de abastecimentos do Kyro com litros, valor e km/l" loading="lazy">
+          <img src="img/kyro-gastos.jpg" alt="Relatório de gastos do Kyro com custo por km e gráfico mensal" loading="lazy">
+          <img src="img/kyro-postos.jpg" alt="Ranking de postos do Kyro por preço do litro e rendimento" loading="lazy">
+        </div>
+        <div class="chips"><span class="chip">Kotlin</span><span class="chip">Jetpack Compose</span><span class="chip">Room</span><span class="chip">IA no aparelho</span><span class="chip">Comandos de voz</span><span class="chip">GitHub Actions</span></div>
+        <p class="note">Telas reais do app com um carro e gastos fictícios. O Kyro só funciona com código de ativação, por isso não há acesso público. Desenvolvido com apoio de IA; eu conduzo o produto, as regras e a validação.</p>
+      </article>
+
+      <article class="card">
         <span class="tag">No ar</span>
         <div class="shots">
           <img class="d" src="img/orbi-desk.jpg" alt="Página inicial do Orbi no computador" loading="lazy">
@@ -165,15 +184,25 @@
       </article>
 
       <article class="card">
-        <span class="tag">Simulação com dados fictícios</span>
+        <span class="tag">Uso próprio · sem servidor</span>
         <div class="shots">
-          <img class="d" src="img/yume-desk.jpg" alt="Tela inicial da simulação do Yume no computador" loading="lazy">
-          <img class="m" src="img/yume-vendas.jpg" alt="Tela de vendas da simulação do Yume no celular" loading="lazy">
+          <img class="d" src="img/yume-desk.jpg" alt="Tela inicial do Yume no computador, com faturamento, vendas por canal e o Box" loading="lazy">
+          <img class="m" src="img/yume-qr.jpg" alt="Página de um produto no Yume, com o QR code pronto para imprimir" loading="lazy">
         </div>
         <h3>Yume</h3>
-        <p>App de controle de estoque e vendas de um ateliê artesanal, de uso próprio. O app real tem dados reais e não é público, então esta é uma simulação com produtos e vendas inventados: dá para navegar, vender e mover estoque, mas nada é salvo.</p>
-        <div class="chips"><span class="chip">PWA</span><span class="chip">Supabase</span><span class="chip">Controle de estoque</span></div>
-        <a class="btn" href="yume-demo/index.html" target="_blank" rel="noopener">Abrir a simulação</a>
+        <p>App de estoque e vendas de um ateliê artesanal, instalável no Android e no iPhone. Não tem servidor: os dados ficam no celular, funcionam sem internet e sincronizam pelo Google Drive da equipe, com cada pessoa entrando com a própria conta Google.</p>
+        <ul>
+          <li><strong>Vendas:</strong> caixa rápido e venda lendo o QR code das etiquetas, com desconto no fim e baixa automática do estoque.</li>
+          <li><strong>Feiras e Box:</strong> agenda de eventos (mala, caixa e fechamento), vários Box com aluguel e comissão, contagem e itens parados.</li>
+          <li><strong>Gestão:</strong> encomendas, despesas, lucro real, relatório em Excel, lixeira de 30 dias e guia do primeiro acesso.</li>
+        </ul>
+        <div class="phones" style="grid-template-columns:repeat(3,1fr)">
+          <img src="img/yume-caixa.jpg" alt="Caixa rápido do Yume no celular" loading="lazy">
+          <img src="img/yume-eventos.jpg" alt="Agenda de eventos do Yume no celular" loading="lazy">
+          <img src="img/yume-box.jpg" alt="Resumo do Box no Yume, com os produtos campeões" loading="lazy">
+        </div>
+        <div class="chips"><span class="chip">PWA</span><span class="chip">Offline</span><span class="chip">IndexedDB</span><span class="chip">Google Drive API</span><span class="chip">QR code</span></div>
+        <p class="note">Telas reais do app com produtos e vendas fictícios. O app é de uso pessoal, por isso não há acesso público.</p>
       </article>
 
     </div>
@@ -210,7 +239,7 @@
     </div>
   </section>
 
-  <footer>São Paulo, SP · As imagens do Orbi e do site são das páginas públicas. O AG One e o Yume só serão mostrados com telas e dados fictícios; nenhum dado real de clientes ou da loja é exibido.</footer>
+  <footer>São Paulo, SP · As imagens do Orbi e do site são das páginas públicas. O AG One, o Kyro e o Yume aparecem com dados fictícios; nenhum dado real de clientes ou da loja é exibido.</footer>
 </div>
 
 <div id="zoom" role="dialog" aria-modal="true" aria-label="Imagem ampliada"><button type="button" aria-label="Fechar">×</button><img alt=""></div>
@@ -220,7 +249,7 @@
   function abrir(src,alt){zi.src=src;zi.alt=alt||'';z.classList.add('on');}
   function fechar(){z.classList.remove('on');zi.removeAttribute('src');}
   document.addEventListener('click',function(e){
-    var img=e.target.closest('.shots img, .gal img');
+    var img=e.target.closest('.shots img, .gal img, .phones img');
     if(img){e.preventDefault();abrir(img.currentSrc||img.src,img.alt);return;}
     if(z.classList.contains('on'))fechar();
   });
