@@ -55,6 +55,8 @@
   @media (max-width:640px){.gal{grid-template-columns:1fr}}
   .phones{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}
   .phones img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;object-position:top;border-radius:12px;border:1px solid var(--line)}
+  .phones.topo{grid-template-columns:repeat(3,1fr);margin-bottom:16px}
+  .phones.topo img{aspect-ratio:9/21.3}
   .shots img,.gal img,.phones img{cursor:zoom-in}
   #zoom{position:fixed;inset:0;background:rgba(0,0,0,.86);display:none;align-items:center;justify-content:center;z-index:50;padding:16px;cursor:zoom-out}
   #zoom.on{display:flex}
@@ -136,13 +138,24 @@
           <img class="m" src="img/site-mob.jpg" alt="Página inicial do site da AG Pickups no celular" loading="lazy">
         </div>
         <h3>Site AG Pickups</h3>
-        <p>Vitrine pública da loja, sincronizada ao AG One: busca com filtros, página de cada veículo, SEO e captura de leads por WhatsApp, avaliação do usado e encomenda de zero km.</p>
-        <div class="chips"><span class="chip">Sincronizado ao CRM</span><span class="chip">SEO</span></div>
+        <p>Vitrine pública da AG Pickups e Multimarcas. O estoque vem direto do AG One: quando um carro entra, muda de preço ou é vendido no sistema, o site acompanha sozinho, sem ninguém cadastrar nada duas vezes.</p>
+        <ul>
+          <li><strong>Vitrine:</strong> busca com filtros e uma página para cada veículo.</li>
+          <li><strong>Captura de leads:</strong> contato por WhatsApp, avaliação do usado para troca e encomenda de zero km, que viram leads para a equipe de vendas.</li>
+          <li><strong>Marketing:</strong> SEO e eventos de visita e de lead enviados ao Meta e ao Google, que alimentam as campanhas de tráfego pago.</li>
+          <li><strong>Desempenho no celular:</strong> fontes servidas pelo próprio site e as tags de marketing carregadas depois da página, sem perder nenhum evento.</li>
+        </ul>
+        <div class="chips"><span class="chip">Sincronizado ao AG One</span><span class="chip">SEO</span><span class="chip">Meta Pixel</span><span class="chip">Google Tag Manager</span><span class="chip">Base44</span></div>
         <a class="btn" href="https://www.agpickups.com.br" target="_blank" rel="noopener">Visitar o site</a>
       </article>
 
       <article class="card">
         <span class="tag">Android · em uso por clientes</span>
+        <div class="phones topo">
+          <img src="img/kyro-inicio.jpg" alt="Tela inicial do Kyro com hodômetro, consumo, lembretes e contas do carro" loading="lazy">
+          <img src="img/kyro-combustivel.jpg" alt="Histórico de abastecimentos do Kyro com litros, valor e km/l" loading="lazy">
+          <img src="img/kyro-gastos.jpg" alt="Relatório de gastos do Kyro com custo por km e gráfico mensal" loading="lazy">
+        </div>
         <h3>Kyro</h3>
         <p>App Android para controlar os gastos do carro: abastecimentos, manutenções, contas, hodômetro e consumo, com lembretes, relatórios e exportação para Excel. O diferencial é falar com o app: <em>“abasteci 40 litros a 6,29”</em> vira um registro pronto.</p>
         <ul>
@@ -150,12 +163,6 @@
           <li><strong>Privacidade:</strong> sem banco de dados online. Os dados ficam no celular, com backup automático no Google Drive do próprio usuário.</li>
           <li><strong>Distribuição:</strong> licença por aparelho com código de ativação assinado, atualização dentro do app e canais de teste e de produção publicados pelo GitHub Actions.</li>
         </ul>
-        <div class="phones">
-          <img src="img/kyro-inicio.jpg" alt="Tela inicial do Kyro com hodômetro, consumo, lembretes e contas do carro" loading="lazy">
-          <img src="img/kyro-combustivel.jpg" alt="Histórico de abastecimentos do Kyro com litros, valor e km/l" loading="lazy">
-          <img src="img/kyro-gastos.jpg" alt="Relatório de gastos do Kyro com custo por km e gráfico mensal" loading="lazy">
-          <img src="img/kyro-postos.jpg" alt="Ranking de postos do Kyro por preço do litro e rendimento" loading="lazy">
-        </div>
         <div class="chips"><span class="chip">Kotlin</span><span class="chip">Jetpack Compose</span><span class="chip">Room</span><span class="chip">IA no aparelho</span><span class="chip">Comandos de voz</span><span class="chip">GitHub Actions</span></div>
         <p class="note">Telas reais do app com um carro e gastos fictícios. O Kyro só funciona com código de ativação, por isso não há acesso público. Desenvolvido com apoio de IA; eu conduzo o produto, as regras e a validação.</p>
       </article>
@@ -167,7 +174,14 @@
           <img class="m" src="img/orbi-mob.jpg" alt="Página inicial do Orbi no celular" loading="lazy">
         </div>
         <h3>Orbi</h3>
-        <p>Notícias de IA em português, com comunidade e chat privado. Node.js e Postgres, com monitoramento de saúde e cópia de segurança.</p>
+        <p>Plataforma que reúne notícias de inteligência artificial do mundo todo, em português, num lugar só, para quem quer acompanhar a área sem ler em inglês nem pular entre vários sites.</p>
+        <ul>
+          <li><strong>Notícias:</strong> o que sai sobre IA lá fora, em português.</li>
+          <li><strong>Comunidade:</strong> espaço para conversar e aprender junto, além de chat privado entre os membros.</li>
+          <li><strong>Back-end próprio:</strong> Node.js com banco Postgres no Supabase, hospedado no Render.</li>
+          <li><strong>Operação:</strong> monitoramento de saúde do serviço e cópia de segurança dos dados.</li>
+        </ul>
+        <p class="note">Projeto próprio, construído com apoio de IA.</p>
         <div class="chips"><span class="chip">Node.js</span><span class="chip">Postgres</span><span class="chip">Supabase</span><span class="chip">Render</span></div>
         <a class="btn" href="https://orbi-44u0.onrender.com/#/" target="_blank" rel="noopener">Abrir o Orbi</a>      </article>
 
@@ -178,8 +192,14 @@
           <img class="m" src="img/vv-serie.jpg" alt="Tela de leitura assistida do Verbo Vivo no celular" loading="lazy">
         </div>
         <h3>Verbo Vivo</h3>
-        <p>App de leitura bíblica que funciona offline e se instala no celular: Bíblia completa, planos de leitura, estudos por série, login com sincronização e IA opcional com a chave protegida no servidor.</p>
-        <div class="chips"><span class="chip">PWA</span><span class="chip">Offline</span><span class="chip">Supabase</span><span class="chip">Row level security</span></div>
+        <p>App de leitura bíblica que se instala no celular e funciona offline, pensado para ler e estudar em grupo.</p>
+        <ul>
+          <li><strong>Leitura:</strong> Bíblia completa em português (66 livros, texto em domínio público), planos de leitura, estudos por série e anotações.</li>
+          <li><strong>Grupo:</strong> login com sincronização entre aparelhos e cargos de dono, revisor e leitor, garantidos pelo próprio banco com regras de acesso por linha.</li>
+          <li><strong>IA com transparência:</strong> IA opcional com a chave protegida no servidor, e o app marca o que é conteúdo revisado, o que foi gerado por IA e o que é reconstrução histórica.</li>
+          <li><strong>Leve:</strong> hospedado na Cloudflare Pages, sem etapa de build.</li>
+        </ul>
+        <div class="chips"><span class="chip">PWA</span><span class="chip">Offline</span><span class="chip">Supabase</span><span class="chip">Row level security</span><span class="chip">Cloudflare Pages</span></div>
         <a class="btn" href="https://verbo-vivo.pages.dev" target="_blank" rel="noopener">Abrir o Verbo Vivo</a>
       </article>
 
